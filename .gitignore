@@ -1,0 +1,22 @@
+# Compiled executables
+chat_client
+chat_server
+daytime_client
+daytime_client2
+daytime_server
+daytime_server2
+echo_client
+echo_server
+frame_client
+frame_server
+select_server
+thread_server
+web_server
+
+# Build files
+*.o
+*.out
+
+# Temporary files
+*.tmp
+*~
