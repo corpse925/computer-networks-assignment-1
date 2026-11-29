@@ -52,6 +52,7 @@ The implementations were developed and tested on Ubuntu Linux using C++17.
 | `chat_client.cpp` | Multi-client chat client |
 | `net.hpp` | Portable socket utility header |
 | `test_60_clients.py` | Client connection testing script |
+| `screenshots/linux/` | 28 Linux screenshots documenting practical testing |
 
 ### Web Server Files
 
@@ -152,6 +153,11 @@ The detailed assignment report, including implementation explanations, testing r
 
 **GitHub:** https://github.com/corpse925/computer-networks-assignment-1
 
+## Screenshot Evidence
+
+The `screenshots/linux/` directory contains 28 screenshots documenting the practical execution and testing of the networking programs on Ubuntu Linux.
+
+The screenshots demonstrate TCP client-server communication, HTTP requests, message framing, multithreading, and multi-client chat functionality.
 ---
 
 *Institute of Space Technology (IST) — Computer Networks Assignment 1*
